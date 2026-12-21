@@ -7,9 +7,7 @@
 
 I am a Software Engineer currently working as Software Engineer II at [BukuWarung](https://bukuwarung.com/) (YC S20).
 
-My journey began in 2012 when I successfully flashed an AT89S51 module with LED-blink firmware. That experience had me locked in, leading to my first paid commission in 2013: designing and implementing an Atmel AVR-based device for a college project. That project eventually resulted in a published paper &#x1F389; (http://www.arpnjournals.org/jeas/research_papers/rp_2017/jeas_0117_5623.pdf). From that point forward, my career has spanned a diverse range of domains—including low-level programming, tool development, frontend and backend game development, and IoT.
-
-Currently, I specialize in lending platform development within the fintech space. Since 2018, I have focused on backend engineering, with a deep specialization in Java since 2020.
+My journey began in 2012 when I successfully flashed an AT89S51 module with LED-blink firmware. That experience had me locked in, leading to my first paid commission in 2013: designing and implementing an Atmel AVR-based device for a college project supervised by a computer engineering professor. That project eventually resulted in a published paper &#x1F389; (http://www.arpnjournals.org/jeas/research_papers/rp_2017/jeas_0117_5623.pdf). From that point forward, my career has spanned a diverse range of domains—including low-level programming, tool development, frontend and backend game development, and IoT. Since 2018, I have focused on backend engineering, with a deep specialization in Java since 2020. Currently, I specialize in lending platform development within the fintech space.
 
 ### Public Repositories
 
